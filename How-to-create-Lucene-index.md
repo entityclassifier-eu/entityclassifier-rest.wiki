@@ -14,7 +14,7 @@
 
 `./configure`
 
-If you create English Wikipedia mirror, then its not necessary to do any modifications. For other languages, your should set your language in `lsearch-global.conf`
+Note: If you create English Wikipedia mirror, then its not necessary to do any modifications. For other languages, your should set your language in `lsearch-global.conf`
 
 4. Start building the index
 
