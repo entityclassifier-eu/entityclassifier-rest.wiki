@@ -1,0 +1,1 @@
+# How to create Lucene index
