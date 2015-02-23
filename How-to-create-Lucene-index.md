@@ -12,7 +12,7 @@ http://sourceforge.net/projects/lucene-search/files/lucene-search/
 
 #### 2. Unpack it in `/usr/local/search/your-index-dir/`
 
-#### 3. Configure it.
+#### 3. Configure it
 
 `./configure`
 Note: If you create English Wikipedia mirror, then its not necessary to do any modifications. For other languages, your should set your language in `lsearch-global.conf`
@@ -29,7 +29,9 @@ Note: by default the Lucene index will listen on port `8123`. If you want to cha
 
 `# Search.port=8000`
 
-#### 6. Test it. If your Lucene daemon is up and running, give it a try:
+#### 6. Test it.
+
+If your Lucene daemon is up and running, give it a try:
 
 `http://example.org:8125/search/wikipedia_mirror_name/Maradona?limit=10`
 
