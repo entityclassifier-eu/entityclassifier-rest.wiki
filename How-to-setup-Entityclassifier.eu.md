@@ -10,3 +10,13 @@
 * (optional) Lucene index for a language
 * (optional) Surface Form Index endpoint for a language
 
+### Clone the repository
+
+`git clone -b master https://github.com/entityclassifier-eu/entityclassifier-rest.git`
+
+### Setup Wikipedia mirror and Lucene index (optional)
+
+Having Wikipedia mirror and/or Lucene index is optional. However, for more efficient entity linking we recommend to run own Wikipedia mirror and Lucene index. Learn [how to setup own Wikipedia mirror](https://github.com/entityclassifier-eu/entityclassifier-rest/wiki/How-to-setup-Wikipedia-mirror) and [how to create a Lucene index](https://github.com/entityclassifier-eu/entityclassifier-rest/wiki/How-to-create-Lucene-index).
+
+### Run the configurator
+
