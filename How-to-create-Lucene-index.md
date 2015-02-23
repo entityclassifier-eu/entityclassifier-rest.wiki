@@ -6,7 +6,7 @@
 
 ### Steps:
 
-1. Download latest LuceneSearch: http://sourceforge.net/projects/lucene-search/files/lucene-search/
+#### 1. Download latest LuceneSearch: http://sourceforge.net/projects/lucene-search/files/lucene-search/
 
 2. Unpack it in /usr/local/search/your-index-dir/
 
