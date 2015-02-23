@@ -13,4 +13,4 @@
 4. Download mwdumper.jar from https://integration.wikimedia.org/ci/view/Java/job/MWDumper-package/ For more read: http://www.mediawiki.org/wiki/Manual:MWDumper
 5. Run the import
 
-`java -jar mwdumper-1.16.jar --format=sql:1.5 pages_full.xml.bz2 | mysql -u thd -p thdm1rr0r -D de_wikipediamirror_2014 `
+`java -jar mwdumper-1.16.jar --format=sql:1.5 pages_full.xml.bz2 | mysql -u your_username -p your_password -D wiki_mirror_name `
