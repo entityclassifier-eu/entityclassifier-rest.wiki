@@ -18,7 +18,7 @@
 
 Having Wikipedia mirror and/or Lucene index is optional. However, for more efficient entity linking we recommend to run own Wikipedia mirror and Lucene index. Learn [how to setup own Wikipedia mirror](https://github.com/entityclassifier-eu/entityclassifier-rest/wiki/How-to-setup-Wikipedia-mirror) and [how to create a Lucene index](https://github.com/entityclassifier-eu/entityclassifier-rest/wiki/How-to-create-Lucene-index).
 
-Note: even without own Wikipedia mirror and Lucene index you can use Entityclassifier.eu by consuming the live Wikipedia mirror API.
+Note: even without own Wikipedia mirror and Lucene index you can use Entityclassifier.eu; by consuming the live Wikipedia mirror API.
 
 ### Run the configurator
 
