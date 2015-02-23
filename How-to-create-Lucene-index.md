@@ -8,9 +8,22 @@
 1. Download latest LuceneSearch: http://sourceforge.net/projects/lucene-search/files/lucene-search/
 2. Unpack it in /usr/local/search/your-index-dir/
 3. Configure it. Run `./configure` If you create English Wikipedia mirror, then its not necessary to do any modifications. For other languages, your should set your language in `lsearch-global.conf`
+4. Start building the index
 
-`nohup java -jar mwdumper-1.16.jar --format=sql:1.5 dewiki-20141111-pages-articles.xml.bz2 | mysql -u your_username -pyour_password -D de_wikipediamirror_2014 > /dev/null 2>&1 &`
+`nohup ./build > build.log 2>&1 & `
 
-... the import can take some time. For small wikipedias about a day, for larger (e.g., English) it can take 1-3 days.
+... the index creation can take 1-2 days for small Wikipedias. For large Wikipedias (e.g., English) it can take 3-5 days.
 
-After the import is done, your Wikipedia mirror should be up and running!
+5. Start the Lucene index daemon
+
+`nohup ./lsearchd > /dev/null 2>&1 &`
+
+Note: by default the Lucene index will listen on port `8123`. If you want to change it, uncomment and set the following line in `lsearch.conf`
+
+`# Search.port=8000`
+
+6. Test it. If your Lucene daemon is up and running, give it a try:
+
+`http://example.org:8125/search/wikipedia_mirror_name/Maradona?limit=10`
+
+You are done!
