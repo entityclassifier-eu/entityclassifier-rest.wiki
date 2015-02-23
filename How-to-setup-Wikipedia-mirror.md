@@ -14,3 +14,7 @@
 5. Run the import
 
 `nohup java -jar mwdumper-1.16.jar --format=sql:1.5 dewiki-20141111-pages-articles.xml.bz2 | mysql -u your_username -pyour_password -D de_wikipediamirror_2014 > /dev/null 2>&1 &`
+
+... the import can take some time. For small wikipedias about a day, for larger (e.g., English) it can take 1-3 days.
+
+After the import is done, your Wikipedia mirror should be up and running!
