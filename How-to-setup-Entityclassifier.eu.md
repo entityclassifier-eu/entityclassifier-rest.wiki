@@ -31,7 +31,7 @@ In the install folder there is a build script. Before running the script check t
 - Running Redis instance. Write down the port of the running instance. You will be asked for the while executing the build script.
 
 
-Run it using the following command:
+After you double-checked the checklist you can run the build script:
 
 `bash build.sh`
 
