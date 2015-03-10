@@ -20,5 +20,37 @@ Having Wikipedia mirror and/or Lucene index is optional. However, for more effic
 
 Note: even without own Wikipedia mirror and Lucene index you can use Entityclassifier.eu, by consuming the live Wikipedia mirror API.
 
-### Run the configurator
+### Run the build script
+
+In the install folder there is a build script. Run it using the following command:
+
+`bash build.sh`
+
+The script will download all required datasets and prepare the configuration document.
+
+### Load the datasets in your mongoDB database
+
+TODO
+
+### Start the REST API
+
+## In Glassfish embedded
+
+TODO
+
+## In a stand-alone Glassfish instance
+
+TODO
+
+### Test it
+
+TODO
+
+You are done!
+
+
+
+
+
+
 
