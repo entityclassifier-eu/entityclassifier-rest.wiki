@@ -22,7 +22,7 @@ Note: even without own Wikipedia mirror and Lucene index you can use Entityclass
 
 ### Run the build script
 
-In the install folder there is a build script. Before running the script check the checklist:
+In the install folder there is a build script. Before running the script double-check the following checklist:
 
 - **Write down the Lucene endpoint URL** (for each language). You will be asked for it while executing the build script. Note: it is optional to have a Lucene index. Due performance issues we recommend having one. It is used for entity linking.
 
