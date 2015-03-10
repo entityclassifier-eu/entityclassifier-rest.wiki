@@ -24,11 +24,11 @@ Note: even without own Wikipedia mirror and Lucene index you can use Entityclass
 
 In the install folder there is a build script. Before running the script check the checklist:
 
-- Running Lucene endpoint (for EN, DE and NL). Write down the Lucene endpoint URL. You will be asked for it while executing the build script. Note: it is optional to have a Lucene index. Due performance issues we recommend having one. It is used for entity linking.
+- **Write down the Lucene endpoint URL** (for each language). You will be asked for it while executing the build script. Note: it is optional to have a Lucene index. Due performance issues we recommend having one. It is used for entity linking.
 
-- Running Wikipedia mirror (for EN, DE and NL). Note. it is optional, but we recommend having one. It is used for entity linking.
+- **Write down the URL of the running Wikipedia mirrors** (for each language). You will be asked for it while executing the build script. Note. it is optional, but we recommend having one. It is used for entity linking.
 
-- Running Redis instance. Write down the port of the running instance. You will be asked for it while executing the build script.
+- **Write down the port of the running Redis instance.** You will be asked for it while executing the build script.
 
 
 After you double-checked the checklist you can run the build script:
