@@ -40,12 +40,12 @@ The configuration file contains locations to each required dataset. The configur
 
 #### 4. Run the datasets loader
 
-`java -Xms9G -Xmx9G -XX:MaxPermSize=1G -XX:PermSize=512M -jar data-loader-1.0-SNAPSHOT.jar /home/milan/data/settings.ini all thddb5`
+`java -Xms9G -Xmx9G -XX:MaxPermSize=1G -XX:PermSize=512M -jar data-loader-1.0-SNAPSHOT.jar /home/milan/data/settings.ini all thddb`
 
 Following parameters are implemented:
-* param(1): settings location
-* param(2): dataset to load (all - will load all dataset, one by one)
-* param(3): mongodb database name
+* param(1): settings location - `/home/milan/data/settings.ini` in the example above
+* param(2): dataset to load (all - will load all dataset, one by one) - `all` in the example above
+* param(3): mongodb database name - `thddb` in the example above
 
 #### 5. Create needed indexes
 
