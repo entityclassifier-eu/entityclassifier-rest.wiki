@@ -28,20 +28,29 @@ TODO
 
 Create the following indexes using the mongoDB shell
 
-Indexes:
+LHD related indexes:
 * db.en_entities_thd_lhd10.createIndex({uri: 1})
 * db.en_entities_thd_lhd10.createIndex({label: 1})
 * db.de_entities_thd_lhd10.createIndex({uri: 1})
 * db.de_entities_thd_lhd10.createIndex({label: 1})
 * db.nl_entities_thd_lhd10.createIndex({uri: 1})
 * db.nl_entities_thd_lhd10.createIndex({label: 1})
+
+DBpedia related indexes:
 * db.en_entities_dbpedia.createIndex({uri: 1})
 * db.en_entities_dbpedia.createIndex({label: 1})
 * db.de_entities_dbpedia.createIndex({uri: 1})
 * db.de_entities_dbpedia.createIndex({label: 1})
 * db.nl_entities_dbpedia.createIndex({uri: 1})
 * db.nl_entities_dbpedia.createIndex({label: 1})
+* db.interlanguage_links.createIndex({en_uri: 1})
+* db.interlanguage_links.createIndex({de_uri: 1})
+* db.interlanguage_links.createIndex({nl_uri: 1})
 
+YAGO related indexes:
+* db.entities_yago.createIndex({uri: 1})
+* db.entities_yago.createIndex({label: 1})
+* db.entities_yago.createIndex({"labels.lang": 1})
 
 
 
