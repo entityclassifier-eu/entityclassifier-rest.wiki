@@ -81,4 +81,4 @@ YAGO related indexes:
 
 In the mongodb shell, using the commands `db.getCollectionNames()` and `db.collection_name.getIndexes()` check whether you have the required collections and indexes in your database.
 
-You are done!
+##You are done!
