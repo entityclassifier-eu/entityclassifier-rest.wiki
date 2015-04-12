@@ -18,7 +18,7 @@ Copy the datasets in the same location where is the compiled jar of the tool.
 
 #### 3. Prepare the configuration file
 
-The configuration file contains locations to each required dataset. The configuration file is a Java property file. See the example of a configuration file bellow.
+The configuration file contains locations to each required dataset. The configuration file is a Java property file. See the configuration file example bellow.
 
 `enDbpediaInstances=/home/milan/data/instance_types_en.nt`
 `deDbpediaInstances=/home/milan/data/instance_types_de.nt`
