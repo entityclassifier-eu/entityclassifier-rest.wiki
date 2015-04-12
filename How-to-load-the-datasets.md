@@ -40,7 +40,7 @@ The configuration file contains locations to each required dataset. The configur
 
 #### 4. Run the datasets loader
 
-TODO
+`java -Xms9G -Xmx9G -XX:MaxPermSize=1G -XX:PermSize=512M -jar data-loader-1.0-SNAPSHOT.jar /home/milan/data/settings.ini all thddb5`
 
 #### 5. Create needed indexes
 
