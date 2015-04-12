@@ -2,7 +2,7 @@
 
 ### Prerequisites
 * Installed and running mongoDB instance 
-* Datasets downloaded. 
+* Java 7.0
 
 ### Steps:
 
