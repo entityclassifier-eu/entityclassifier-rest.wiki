@@ -5,6 +5,8 @@
 * datasets downloaded. The list of required datasets are as follows:
   * a
   * b
+  * a
+  * c* 
 
 ### Steps:
 
