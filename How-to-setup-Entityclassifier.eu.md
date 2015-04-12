@@ -37,13 +37,14 @@ After you double-checked the checklist you can run the build script:
 
 The script will download all required datasets and prepare the configuration document.
 
-### Load the datasets in your mongoDB database
+### Load the datasets in your mongoDB data store
 
-TODO
+Prerequisites:
+- installed and running mongoDB instance
 
 ### Deploy the REST API
 
-## In a stand-alone Glassfish instance
+### In a stand-alone Glassfish instance
 
 Compile the `entityclassifier-rest` application and deploy the war to your Glassfish instance.
 
