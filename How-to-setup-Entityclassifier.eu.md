@@ -41,15 +41,11 @@ The script will download all required datasets and prepare the configuration doc
 
 TODO
 
-### Start the REST API
-
-## In Glassfish embedded
-
-TODO
+### Deploy the REST API
 
 ## In a stand-alone Glassfish instance
 
-TODO
+Compile the `entityclassifier-rest` application and deploy the war to your Glassfish instance.
 
 ### Test it
 
