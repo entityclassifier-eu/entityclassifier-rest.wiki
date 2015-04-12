@@ -6,7 +6,7 @@
   * English, German and Dutch partition of LHD v1.0
   * DBpedia instances partitions for English, German and Dutch
   * DBpedia interlanguage links for English, German and Dutch
-  * YAGO2S partitions (YAGO labels, YAGO types, YAGO multilanguage labels, yago taxonomy?)
+  * YAGO2S datasets (YAGO labels, YAGO types, YAGO multilanguage labels, yago taxonomy?)
 
 ### Steps:
 
