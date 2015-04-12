@@ -14,13 +14,8 @@
 
 `git clone -b master https://github.com/entityclassifier-eu/entityclassifier-rest.git`
 
-### 2. Setup own Wikipedia mirror and Lucene index (optional)
 
-Having Wikipedia mirror and/or Lucene index is optional. However, for more efficient entity linking we recommend to run own Wikipedia mirror and Lucene index. Learn [how to setup own Wikipedia mirror](https://github.com/entityclassifier-eu/entityclassifier-rest/wiki/How-to-setup-Wikipedia-mirror) and [how to create a Lucene index](https://github.com/entityclassifier-eu/entityclassifier-rest/wiki/How-to-create-Lucene-index).
-
-Note: even without own Wikipedia mirror and Lucene index you can use Entityclassifier.eu, by consuming the live Wikipedia's API.
-
-### 3. Run the build script
+### 2. Run the build script
 
 In the install folder there is a build script. Before running the script double-check the following checklist:
 
@@ -36,9 +31,15 @@ After you double-checked the checklist you can run the build script:
 
 The script will download all required datasets and prepare the configuration document.
 
-### 4. Load the datasets in your mongoDB data store
+### 2. Load the datasets in your mongoDB data store
 
 Instructions on [how to load the datasets](https://github.com/entityclassifier-eu/entityclassifier-rest/wiki/How-to-load-the-datasets).
+
+### 4. Setup own Wikipedia mirror and Lucene index (optional)
+
+Having Wikipedia mirror and/or Lucene index is optional. However, for more efficient entity linking we recommend to run own Wikipedia mirror and Lucene index. Learn [how to setup own Wikipedia mirror](https://github.com/entityclassifier-eu/entityclassifier-rest/wiki/How-to-setup-Wikipedia-mirror) and [how to create a Lucene index](https://github.com/entityclassifier-eu/entityclassifier-rest/wiki/How-to-create-Lucene-index).
+
+Note: even without own Wikipedia mirror and Lucene index you can use Entityclassifier.eu, by consuming the live Wikipedia's API.
 
 ### 5. Deploy the REST API
 
