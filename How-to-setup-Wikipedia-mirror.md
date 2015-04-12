@@ -30,6 +30,6 @@ Download location https://integration.wikimedia.org/ci/view/Java/job/MWDumper-pa
 
 #### 6. Give it a try
 
-Goto http://your-web-server.com/wikipedia_mirror_name/
+Go to http://your-web-server.com/wikipedia_mirror_name/
 
 #### You are done!
