@@ -20,22 +20,22 @@ Copy the datasets in the same location where is the compiled jar of the tool.
 
 The configuration file contains locations to each required dataset. The configuration file is a Java property file. See the example of a configuration file bellow.
 
-`enDbpediaInstances=/home/milan/datasets/instance_types_en.nt`
-`deDbpediaInstances=/home/milan/datasets/instance_types_de.nt`
-`nlDbpediaInstances=/home/milan/datasets/instance_types_nl.nt`
+`enDbpediaInstances=/home/milan/data/instance_types_en.nt`
+`deDbpediaInstances=/home/milan/data/instance_types_de.nt`
+`nlDbpediaInstances=/home/milan/data/instance_types_nl.nt`
 
-`enLHD10=/home/milan/datasets/en.LHDv1.draft.nt`
-`deLHD10=/home/milan/datasets/de.LHDv1.draft.nt`
-`nlLHD10=/home/milan/datasets/nl.LHDv1.draft.nt`
+`enLHD10=/home/milan/data/en.LHDv1.draft.nt`
+`deLHD10=/home/milan/data/de.LHDv1.draft.nt`
+`nlLHD10=/home/milan/data/nl.LHDv1.draft.nt`
 
-`interlangLinksEN=/home/milan/datasets/interlanguage_links_en.ttl`
-`interlangLinksDE=/home/milan/datasets/interlanguage_links_de.ttl`
-`interlangLinksNL=/home/milan/datasets/interlanguage_links_nl.ttl`
+`interlangLinksEN=/home/milan/data/interlanguage_links_en.ttl`
+`interlangLinksDE=/home/milan/data/interlanguage_links_de.ttl`
+`interlangLinksNL=/home/milan/data/interlanguage_links_nl.ttl`
 
-`yagoLabels=/home/milan/datasets/yagoLabels.tsv`
-`yagoTypes=/home/milan/datasets/yagoTypes.tsv`
-`yagoMultilanguageLabels=/home/milan/datasets/yagoMultilingualInstanceLabels.tsv`
-`yagoTaxonomy=/home/milan/datasets/yagoTaxonomy.tsv`
+`yagoLabels=/home/milan/data/yagoLabels.tsv`
+`yagoTypes=/home/milan/data/yagoTypes.tsv`
+`yagoMultilanguageLabels=/home/milan/data/yagoMultilingualInstanceLabels.tsv`
+`yagoTaxonomy=/home/milan/data/yagoTaxonomy.tsv`
 
 #### 4. Run the datasets loader
 
