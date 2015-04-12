@@ -64,6 +64,6 @@ YAGO related indexes:
 
 #### 6. Test it.
 
-Using the command `db.getCollectionNames()` check whether you have the following list of collections in your database.
+Using the command `db.getCollectionNames()` and `db.collection_name.getIndexes()` check whether you have the required collections and indexes in your database.
 
 You are done!
