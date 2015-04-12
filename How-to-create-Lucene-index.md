@@ -2,7 +2,7 @@
 
 ### Prerequesites
 * running Wikipedia mirror
-* Java 7 or newer
+* Java 1.7 or newer
 
 ### Steps:
 
