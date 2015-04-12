@@ -42,7 +42,7 @@ Instructions on [how to load the datasets](https://github.com/entityclassifier-e
 
 ### 5. Deploy the REST API
 
-### In a stand-alone Glassfish instance
+#### In a stand-alone Glassfish instance
 
 Compile the `entityclassifier-rest` application and deploy the war to your Glassfish instance.
 
