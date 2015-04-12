@@ -47,6 +47,8 @@ Following parameters are implemented:
 * param(2): dataset to load (all - will load all dataset, one by one) - `all` in the example above
 * param(3): mongodb database name - `thddb` in the example above
 
+Important note: the dataset import can take some time. Approximately 1-2 days for the three languages (en, de, nl).
+
 #### 5. Create indexes
 
 Create the following indexes using the mongoDB shell
