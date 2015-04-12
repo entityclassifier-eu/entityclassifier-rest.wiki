@@ -50,4 +50,5 @@ Compile the `entityclassifier-rest` application and deploy the war to your Glass
 
 `curl -v "http://localhost:8080/thd/api/v2/extraction?apikey=YOUR_API_KEY&format=xml&provenance=thd&entity_type=ne" -d "The Charles Bridge is a famous historic bridge that crosses the Vltava river in Prague, Czech Republic."`
 
-You are done!
+
+# You are done!
