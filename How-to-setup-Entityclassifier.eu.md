@@ -10,7 +10,7 @@
 
 ##Steps: 
 
-1. Clone the repository
+### 1. Clone the repository
 
 `git clone -b master https://github.com/entityclassifier-eu/entityclassifier-rest.git`
 
