@@ -20,23 +20,22 @@ Copy the datasets in the same location where is the compiled jar of the tool.
 
 The configuration file contains locations to each required dataset. The configuration file is a Java property file. See the example of a configuration file bellow.
 
-`enDbpediaInstances=/Users/Milan/Documents/research/repositories/linked-tv/code/thd-v04/scripts/datasets/dbpedia-3.9/instance_types_en.nt`
-`deDbpediaInstances=/Users/Milan/Documents/research/repositories/linked-tv/code/thd-v04/scripts/datasets/dbpedia-3.9/instance_types_de.nt`
-`nlDbpediaInstances=/Users/Milan/Documents/research/repositories/linked-tv/code/thd-v04/scripts/datasets/dbpedia-3.9/instance_types_nl.nt`
+`enDbpediaInstances=/home/milan/datasets/instance_types_en.nt`
+`deDbpediaInstances=/home/milan/datasets/instance_types_de.nt`
+`nlDbpediaInstances=/home/milan/datasets/instance_types_nl.nt`
 
-`enLHD10=/Users/Milan/Documents/research/repositories/linked-tv/code/thd-v04/scripts/datasets/lhd-2.3.8/1.0/en.LHDv1.draft.nt`
-`deLHD10=/Users/Milan/Documents/research/repositories/linked-tv/code/thd-v04/scripts/datasets/lhd-2.3.8/1.0/de.LHDv1.draft.nt`
-`nlLHD10=/Users/Milan/Documents/research/repositories/linked-tv/code/thd-v04/scripts/datasets/lhd-2.3.8/1.0/nl.LHDv1.draft.nt`
+`enLHD10=/home/milan/datasets/en.LHDv1.draft.nt`
+`deLHD10=/home/milan/datasets/de.LHDv1.draft.nt`
+`nlLHD10=/home/milan/datasets/nl.LHDv1.draft.nt`
 
-`interlangLinksEN=/Users/Milan/Documents/research/repositories/linked-tv/code/thd-v04/scripts/datasets/dbpedia-3.9/interlanguage_links_en.ttl`
-`interlangLinksDE=/Users/Milan/Documents/research/repositories/linked-tv/code/thd-v04/scripts/datasets/dbpedia-3.9/interlanguage_links_de.ttl`
-`interlangLinksNL=/Users/Milan/Documents/research/repositories/linked-tv/code/thd-v04/scripts/datasets/dbpedia-3.9/interlanguage_links_nl.ttl`
+`interlangLinksEN=/home/milan/datasets/interlanguage_links_en.ttl`
+`interlangLinksDE=/home/milan/datasets/interlanguage_links_de.ttl`
+`interlangLinksNL=/home/milan/datasets/interlanguage_links_nl.ttl`
 
-`yagoLabels=/Users/Milan/Documents/research/repositories/linked-tv/code/thd-v04/scripts/datasets/yago/yagoLabels.tsv`
-`yagoTypes=/Users/Milan/Documents/research/repositories/linked-tv/code/thd-v04/scripts/datasets/yago/yagoTypes.tsv`
-`yagoMultilanguageLabels=/Users/Milan/Documents/research/repositories/linked-tv/code/thd-v04/scripts/datasets/yago/yagoMultilingualInstanceLabels.tsv`
-`yagoTaxonomy=/Users/Milan/Documents/research/repositories/linked-tv/code/thd-v04/scripts/datasets/yago/yagoTaxonomy.tsv`
- 
+`yagoLabels=/home/milan/datasets/yagoLabels.tsv`
+`yagoTypes=/home/milan/datasets/yagoTypes.tsv`
+`yagoMultilanguageLabels=/home/milan/datasets/yagoMultilingualInstanceLabels.tsv`
+`yagoTaxonomy=/home/milan/datasets/yagoTaxonomy.tsv`
 
 #### 4. Run the datasets loader
 
