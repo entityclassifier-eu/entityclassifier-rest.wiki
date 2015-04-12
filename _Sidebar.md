@@ -6,4 +6,6 @@
 
 [**How to create Lucene index**](https://github.com/entityclassifier-eu/entityclassifier-rest/wiki/How-to-create-Lucene-index)
 
+[**How to load the datasets**](https://github.com/entityclassifier-eu/entityclassifier-rest/wiki/How-to-load-the-datasets)
+
 [**Disclaimer**](https://github.com/entityclassifier-eu/entityclassifier-rest/wiki/Disclaimer)
