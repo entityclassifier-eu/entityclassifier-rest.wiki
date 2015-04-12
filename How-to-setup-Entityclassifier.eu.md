@@ -8,19 +8,19 @@
 * (optional) Lucene index for a language
 * (optional) Surface Form Index endpoint for a language
 
-##Steps: 
+##Steps:
 
 ### 1. Clone the repository
 
 `git clone -b master https://github.com/entityclassifier-eu/entityclassifier-rest.git`
 
-2. (optional) Setup own Wikipedia mirror and Lucene index
+### 2. (optional) Setup own Wikipedia mirror and Lucene index
 
 Having Wikipedia mirror and/or Lucene index is optional. However, for more efficient entity linking we recommend to run own Wikipedia mirror and Lucene index. Learn [how to setup own Wikipedia mirror](https://github.com/entityclassifier-eu/entityclassifier-rest/wiki/How-to-setup-Wikipedia-mirror) and [how to create a Lucene index](https://github.com/entityclassifier-eu/entityclassifier-rest/wiki/How-to-create-Lucene-index).
 
 Note: even without own Wikipedia mirror and Lucene index you can use Entityclassifier.eu, by consuming the live Wikipedia's API.
 
-3. Run the build script
+### 3. Run the build script
 
 In the install folder there is a build script. Before running the script double-check the following checklist:
 
@@ -36,24 +36,18 @@ After you double-checked the checklist you can run the build script:
 
 The script will download all required datasets and prepare the configuration document.
 
-4. Load the datasets in your mongoDB data store
+### 4. Load the datasets in your mongoDB data store
 
 Instructions on [how to load the datasets](https://github.com/entityclassifier-eu/entityclassifier-rest/wiki/How-to-load-the-datasets).
 
-5. Deploy the REST API
+### 5. Deploy the REST API
 
 ### In a stand-alone Glassfish instance
 
 Compile the `entityclassifier-rest` application and deploy the war to your Glassfish instance.
 
-6. Test it
+### 6. Test it
 
 `curl -v "http://localhost:8080/thd/api/v2/extraction?apikey=YOUR_API_KEY&format=xml&provenance=thd&entity_type=ne" -d "The Charles Bridge is a famous historic bridge that crosses the Vltava river in Prague, Czech Republic."`
 
 You are done!
-
-
-
-
-
-
