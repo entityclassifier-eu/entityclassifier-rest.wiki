@@ -13,10 +13,10 @@
 #### 2. Download all the datasets as listed above.
 
 Download the datasets. The list of required datasets are as follows:
-  * English, German and Dutch LHD v1.0 datasets
-  * DBpedia instances datasets for English, German and Dutch
-  * DBpedia interlanguage links datasets for English, German and Dutch
-  * YAGO2S datasets: YAGO labels, YAGO types, YAGO multilanguage labels
+  * English, German and Dutch [LHD v1.0](http://ner.vse.cz/datasets/linkedhypernyms/) datasets
+  * DBpedia instances datasets for [English](http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/en/instance_types_en.nt.bz2), [German](http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/de/instance_types_en_uris_de.nt.bz2) and [Dutch](http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/nl/instance_types_en_uris_nl.nt.bz2)
+  * DBpedia interlanguage links datasets for [English](http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/en/old_interlanguage_links_en.nt.bz2), [German](http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/de/old_interlanguage_links_de.nt.bz2) and [Dutch](http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/nl/old_interlanguage_links_nl.nt.bz2)
+  * YAGO2S datasets: [YAGO labels](http://resources.mpi-inf.mpg.de/yago-naga/yago/download/yago/yagoLabels.tsv.7z), [YAGO types](http://resources.mpi-inf.mpg.de/yago-naga/yago/download/yago/yagoTypes.tsv.7z), [YAGO multilingual labels](http://resources.mpi-inf.mpg.de/yago-naga/yago/download/yago/yagoLabels.tsv.7z)
 
 #### 3. Prepare the configuration file
 
