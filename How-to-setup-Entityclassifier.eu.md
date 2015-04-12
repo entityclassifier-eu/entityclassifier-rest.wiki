@@ -39,7 +39,7 @@ The script will download all required datasets and prepare the configuration doc
 
 ### Load the datasets in your mongoDB data store
 
-Instructions on [how to load the datasets](https://github.com/entityclassifier-eu/entityclassifier-rest/wiki/How-to-setup-Wikipedia-mirror).
+Instructions on [how to load the datasets](https://github.com/entityclassifier-eu/entityclassifier-rest/wiki/How-to-load-the-datasets).
 
 ### Deploy the REST API
 
