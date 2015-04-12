@@ -42,6 +42,11 @@ The configuration file contains locations to each required dataset. The configur
 
 `java -Xms9G -Xmx9G -XX:MaxPermSize=1G -XX:PermSize=512M -jar data-loader-1.0-SNAPSHOT.jar /home/milan/data/settings.ini all thddb5`
 
+Following parameters are implemented:
+* param(1): settings location
+* param(2): dataset to load (all - will load all dataset, one by one)
+* param(3): mongodb database name
+
 #### 5. Create needed indexes
 
 Create the following indexes using the mongoDB shell
