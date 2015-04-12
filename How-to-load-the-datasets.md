@@ -2,11 +2,7 @@
 
 ### Prerequisites
 * Installed and running mongoDB instance 
-* Datasets downloaded. The list of required datasets are as follows:
-  * English, German and Dutch partition of LHD v1.0
-  * DBpedia instances partitions for English, German and Dutch
-  * DBpedia interlanguage links for English, German and Dutch
-  * YAGO2S datasets (YAGO labels, YAGO types, YAGO multilanguage labels, yago taxonomy?)
+* Datasets downloaded. 
 
 ### Steps:
 
@@ -14,7 +10,11 @@
 
 #### 2. Download all the datasets as listed above.
 
-Copy the datasets in the same location where is the compiled jar of the tool.
+Download the datasets. The list of required datasets are as follows:
+  * English, German and Dutch LHD v1.0 datasets
+  * DBpedia instances datasets for English, German and Dutch
+  * DBpedia interlanguage links datasets for English, German and Dutch
+  * YAGO2S datasets: YAGO labels, YAGO types, YAGO multilanguage labels
 
 #### 3. Prepare the configuration file
 
