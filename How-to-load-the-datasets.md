@@ -1,38 +1,60 @@
 # How to load the datasets
 
 ### Prerequisites
-* installed and running mongoDB instance 
-* datasets downloaded. The list of required datasets are as follows:
-  * a 
-  * a 
-  * a 
-  * a 
-  * a 
+* Installed and running mongoDB instance 
+* Datasets downloaded. The list of required datasets are as follows:
+  * English, German and Dutch partition of LHD v1.0
+  * DBpedia instances partitions for English, German and Dutch
+  * DBpedia interlanguage links for English, German and Dutch
+  * YAGO2S partitions (YAGO labels, YAGO types, YAGO multilanguage labels, yago taxonomy?)
 
 ### Steps:
 
-#### 1. Download latest LuceneSearch
+#### 1. Clone this repository and build the tool
+
+#### 2. Download all the datasets as listed above.
+
+Copy the datasets in the same location where is the compiled jar of the tool.
+
+#### 3. Prepare the configuration file
+
+The configuration file contains locations to each required dataset. See the configuration file example. 
+
+#### 4. Run the datasets loader
 
 TODO
 
-#### 2. Unpack it in `/usr/local/search/your-index-dir/`
+#### 5. Create needed indexes
 
-TODO
+Create the following indexes using the mongoDB shell
 
-#### 3. Configure it
+Indexes:
+* db.en_entities_thd_lhd10.createIndex({uri: 1})
+* db.en_entities_thd_lhd10.createIndex({label: 1})
+* db.de_entities_thd_lhd10.createIndex({uri: 1})
+* db.de_entities_thd_lhd10.createIndex({label: 1})
+* db.nl_entities_thd_lhd10.createIndex({uri: 1})
+* db.nl_entities_thd_lhd10.createIndex({label: 1})
+* db.en_entities_dbpedia.createIndex({uri: 1})
+* db.en_entities_dbpedia.createIndex({label: 1})
+* db.de_entities_dbpedia.createIndex({uri: 1})
+* db.de_entities_dbpedia.createIndex({label: 1})
+* db.nl_entities_dbpedia.createIndex({uri: 1})
+* db.nl_entities_dbpedia.createIndex({label: 1})
 
-TODO
 
-#### 4. Start building the index
 
-TODO
 
-#### 5. Start the Lucene index daemon
 
-TODO
+
+
+
+
+
+
 
 #### 6. Test it.
 
-TODO
+Using the command `db.getCollectionNames()` check whether you have the following list of collections in your database.
 
 You are done!
