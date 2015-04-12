@@ -3,10 +3,9 @@
 ### Prerequisites
 * installed and running mongoDB instance 
 * datasets downloaded. The list of required datasets are as follows:
-  * a
-  * b
-  * a
-  * c* 
+  * a 
+  * a 
+  * c  
 
 ### Steps:
 
