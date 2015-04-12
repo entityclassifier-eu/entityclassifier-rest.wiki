@@ -52,18 +52,8 @@ YAGO related indexes:
 * db.entities_yago.createIndex({label: 1})
 * db.entities_yago.createIndex({"labels.lang": 1})
 
-
-
-
-
-
-
-
-
-
-
 #### 6. Test it.
 
-Using the command `db.getCollectionNames()` and `db.collection_name.getIndexes()` check whether you have the required collections and indexes in your database.
+Using the commands `db.getCollectionNames()` and `db.collection_name.getIndexes()` check whether you have the required collections and indexes in your database.
 
 You are done!
