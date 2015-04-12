@@ -2,11 +2,13 @@
 
 ### Prerequisites
 * Installed and running mongoDB instance 
-* Java 7.0
+* Java 1.7 or newer
 
 ### Steps:
 
 #### 1. Clone this repository and build the tool
+
+`git clone -b master https://github.com/entityclassifier-eu/data-loader.git`
 
 #### 2. Download all the datasets as listed above.
 
