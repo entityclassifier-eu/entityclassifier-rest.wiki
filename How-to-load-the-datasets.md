@@ -50,7 +50,7 @@ Following parameters are implemented:
 * param(1): settings location - `/home/milan/data/settings.ini` in the example above
 * param(2): dataset to load (all - will load all dataset, one by one) - `all` in the example above
 
-Other possible values: loadDbpediaInstanceTypesEN, loadDbpediaInstanceTypesDE, loadDbpediaInstanceTypesNL, loadInterlanguageLinksEN, loadInterlanguageLinksDE, loadInterlanguageLinksNL, loadYAGOLabels, loadYAGOTypes, loadLHD10EN, loadLHD10DE, loadLHD10NL
+Other possible values: `loadDbpediaInstanceTypesEN`, `loadDbpediaInstanceTypesDE`, `loadDbpediaInstanceTypesNL`, `loadInterlanguageLinksEN`, `loadInterlanguageLinksDE`, `loadInterlanguageLinksNL`, `loadYAGOLabels`, `loadYAGOTypes`, `loadLHD10EN`, `loadLHD10DE`, `loadLHD10NL`
 
 * param(3): mongodb database name - `thddb` in the example above
 
