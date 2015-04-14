@@ -20,7 +20,7 @@ Download the datasets. The list of required datasets are as follows:
 
 #### 3. Prepare the configuration file
 
-The configuration file contains locations to each required dataset. The configuration file is a Java property file. See the configuration file example bellow.
+The configuration file contains locations to each required dataset. The configuration file is a Java property file. See the configuration file [example](https://github.com/entityclassifier-eu/data-loader/blob/master/src/main/resources/resources/settings.ini) bellow.
 
 `enDbpediaInstances=/home/milan/data/instance_types_en.nt`
 `deDbpediaInstances=/home/milan/data/instance_types_de.nt`
