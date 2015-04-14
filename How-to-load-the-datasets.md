@@ -13,7 +13,7 @@
 #### 2. Download all the datasets as listed above.
 
 Download the datasets. The list of required datasets are as follows:
-  * English, German and Dutch [LHD v1.0](http://ner.vse.cz/datasets/linkedhypernyms/) datasets
+  * [English](http://boa.lmcloud.vse.cz/LHD/3.9/en.LHDv1.draft.nt.gz), [German](http://boa.lmcloud.vse.cz/LHD/3.9/de.LHDv1.draft.nt.gz) and [Dutch](http://boa.lmcloud.vse.cz/LHD/3.9/nl.LHDv1.draft.nt.gz) [LHD v1.0](http://ner.vse.cz/datasets/linkedhypernyms/) datasets
   * DBpedia instances datasets for [English](http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/en/instance_types_en.nt.bz2), [German](http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/de/instance_types_de.nt.bz2) and [Dutch](http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/nl/instance_types_nl.nt.bz2)
   * DBpedia interlanguage links datasets for [English](http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/en/interlanguage_links_en.ttl.bz2), [German](http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/de/interlanguage_links_de.ttl.bz2) and [Dutch](http://data.dws.informatik.uni-mannheim.de/dbpedia/2014/nl/interlanguage_links_nl.ttl.bz2)
   * YAGO2S datasets: [YAGO labels](http://resources.mpi-inf.mpg.de/yago-naga/yago/download/yago/yagoLabels.tsv.7z), [YAGO types](http://resources.mpi-inf.mpg.de/yago-naga/yago/download/yago/yagoTypes.tsv.7z).
