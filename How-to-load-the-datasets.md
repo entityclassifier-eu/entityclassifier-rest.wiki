@@ -38,6 +38,9 @@ The configuration file contains locations to each required dataset. The configur
 `yagoTypes=/home/milan/data/yagoTypes.tsv`
 
 #### 4. Run the datasets loader
+Get the latest version of loader https://raw.githubusercontent.com/entityclassifier-eu/data-loader/master/target/data-loader-1.0-SNAPSHOT-jar-with-dependencies.jar
+
+Run the loader
 
 `java -Xms9G -Xmx9G -XX:MaxPermSize=1G -XX:PermSize=512M -jar data-loader-1.0-SNAPSHOT.jar /home/milan/data/settings.ini all thddb`
 
