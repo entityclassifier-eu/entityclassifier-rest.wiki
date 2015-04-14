@@ -36,7 +36,6 @@ The configuration file contains locations to each required dataset. The configur
 
 `yagoLabels=/home/milan/data/yagoLabels.tsv`
 `yagoTypes=/home/milan/data/yagoTypes.tsv`
-`yagoMultilanguageLabels=/home/milan/data/yagoMultilingualInstanceLabels.tsv`
 
 #### 4. Run the datasets loader
 
