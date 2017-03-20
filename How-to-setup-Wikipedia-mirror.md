@@ -20,7 +20,8 @@ The `XXwiki-latest-pages-articles.xml.bz2` file. Check the dumps download locati
 
 #### 4. Download mwdumper.jar
 
-Download location https://integration.wikimedia.org/ci/view/Java/job/MWDumper-package/ For more read: http://www.mediawiki.org/wiki/Manual:MWDumper
+Download location https://dumps.wikimedia.org/tools/
+Further information: http://www.mediawiki.org/wiki/Manual:MWDumper
 
 #### 5. Run the import
 
