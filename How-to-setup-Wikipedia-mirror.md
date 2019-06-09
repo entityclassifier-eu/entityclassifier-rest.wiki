@@ -16,7 +16,7 @@ http://www.mediawiki.org/
 
 #### 3. Download the latest Wikipedia dump
 
-The `XXwiki-latest-pages-articles.xml.bz2` file. Check the dumps download locations: http://en.wikipedia.org/wiki/Wikipedia:Database_download#Where_do_I_get...
+The `XXwiki-latest-pages-articles.xml.bz2` file. Check the dumps download locations: https://en.wikipedia.org/wiki/Wikipedia:Database_download#Where_do_I_get_it%3F
 
 #### 4. Download mwdumper.jar
 
